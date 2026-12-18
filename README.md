@@ -6,6 +6,7 @@ Interface de agenda cultural fictícia para a cidade de Corrente, Piauí. Projet
 
 - Breno de Souza Guedes
 - Marina Alves dos Santos
+- Vinicius Vieira Romão 
 
 
 ## Descrição
