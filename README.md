@@ -1,6 +1,6 @@
 # Circuito Cultural
 
-Interface de agenda cultural fictícia para a cidade de Corrente, Piauí. Projeto acadêmico desenvolvido para a atividade prática de React da disciplina Programação para Internet II.
+Interface de agenda cultural fictícia para a cidade de Corrente, Piauí. Projeto acadêmico desenvolvido para a atividade prática de React da disciplina Programação para Internet II (ADS - IFPI).
 
 ## Integrantes
 
