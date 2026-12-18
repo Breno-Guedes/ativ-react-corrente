@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; font-family: Arial, Helvetica, sans-serif; color: #202522; background: #f8f7f3; -webkit-font-smoothing: antialiased; }
+button, a { font: inherit; }
+a { color: inherit; }
+button:focus-visible, a:focus-visible { outline: 3px solid #df6947; outline-offset: 4px; }
+::selection { background: #e5ab91; color: #202522; }

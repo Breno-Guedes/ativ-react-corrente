@@ -1,0 +1,381 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ffffff;
+    color: #222;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.aplicacao {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ccc;
+}
+
+.marca {
+    color: #000;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.marca small {
+    display: block;
+    font-size: 11px;
+    font-weight: normal;
+    color: #666;
+}
+
+.navegacao {
+    display: flex;
+    gap: 20px;
+}
+
+.navegacao a {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navegacao a:hover {
+    text-decoration: underline;
+}
+
+.cabecalho-acao {
+    padding: 8px 14px;
+    border: 1px solid #333;
+    border-radius: 6px;
+    color: #333;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* Remove ícones/bolinhas decorativas */
+.marca-simbolo,
+.ponto-vivo,
+.hero-poster,
+.arte-forma,
+.faixa-marca {
+    display: none;
+}
+
+/* Apresentação (Hero) */
+.hero {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+}
+
+.sobretitulo {
+    color: #555;
+    font-size: 13px;
+}
+
+.hero h1 {
+    margin: 15px auto;
+    font-size: 40px;
+    max-width: 700px;
+}
+
+.hero h1 em {
+    color: #1a8a44;
+    font-style: normal;
+}
+
+.hero-conteudo > p {
+    max-width: 550px;
+    margin: 0 auto 20px;
+    color: #444;
+    font-size: 15px;
+}
+
+.botao-principal {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #1a8a44;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.botao-principal:hover {
+    background: #146c35;
+}
+
+.hero-rodape {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    color: #666;
+    font-size: 12px;
+}
+
+/* Seção de Eventos */
+.agenda-secao {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+.agenda-cabecalho {
+    margin-bottom: 20px;
+}
+
+.texto-escuro {
+    color: #666;
+    font-size: 12px;
+}
+
+.agenda-cabecalho h2 {
+    margin: 5px 0;
+    font-size: 28px;
+}
+
+.filtros {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.filtro {
+    padding: 8px 14px;
+    border: 1px solid #999;
+    border-radius: 6px;
+    background: #f4f4f4;
+    color: #222;
+    cursor: pointer;
+}
+
+.filtro:hover,
+.filtro.ativo {
+    background: #1a8a44;
+    color: white;
+    border-color: #1a8a44;
+}
+
+.contagem {
+    margin-left: auto;
+    color: #555;
+    font-size: 13px;
+}
+
+/* Grade de Eventos */
+.grade-eventos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.evento-card {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.evento-arte {
+    height: 85px;
+    padding: 12px;
+    background: #e5e5e5;
+    position: relative;
+    font-size: 12px;
+    color: #222;
+}
+
+/* Classes originais de cor por área */
+.arte-azul {
+    background: #a9c9e8;
+}
+
+.arte-amarela {
+    background: #f5df8b;
+}
+
+.arte-terracota {
+    background: #f2b17e;
+}
+
+.arte-verde {
+    background: #a8dfb8;
+}
+
+.arte-violeta {
+    background: #d8c2f0;
+}
+
+.arte-rosa {
+    background: #efaaaa;
+}
+
+.evento-numero {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+}
+
+.arte-tipo {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+}
+
+.evento-info {
+    padding: 15px;
+}
+
+.evento-meta {
+    display: flex;
+    gap: 8px;
+    color: #666;
+    font-size: 12px;
+}
+
+.evento-info h3 {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.evento-local {
+    color: #555;
+    font-size: 13px;
+}
+
+.evento-baixo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+}
+
+.evento-tag {
+    background: #f0f0f0;
+    border-radius: 5px;
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+.data-mini b {
+    font-size: 18px;
+}
+
+.data-mini span {
+    font-size: 11px;
+    color: #666;
+}
+
+/* Faixa final */
+.faixa-final {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 20px;
+    border-top: 1px solid #ccc;
+}
+
+.faixa-final h2 {
+    font-size: 20px;
+}
+
+.faixa-final > a {
+    padding: 8px 14px;
+    border: 1px solid #333;
+    border-radius: 6px;
+    color: #333;
+    text-decoration: none;
+}
+
+/* Rodapé ocupando 100% da largura da tela */
+.rodape {
+    width: 100%;
+    padding: 35px 20px 20px;
+    background: #222;
+    color: #eee;
+    margin-top: 20px;
+}
+
+.rodape-topo {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #444;
+}
+
+.marca-clara {
+    color: #fff;
+}
+
+.marca-clara small {
+    color: #bbb;
+}
+
+.rodape-topo > p {
+    font-size: 13px;
+    color: #ccc;
+}
+
+.rodape-base {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    font-size: 12px;
+    color: #bbb;
+}
+
+/* Responsividade básica */
+@media (max-width: 768px) {
+    .grade-eventos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 520px) {
+    .navegacao {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .grade-eventos {
+        grid-template-columns: 1fr;
+    }
+
+    .rodape-base {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
